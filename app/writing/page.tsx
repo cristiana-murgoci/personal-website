@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import sharp from 'sharp';
+import snapshot from '../../data/shelf-snapshot.json';
 import styles from '../page.module.css';
 import Dollhouse, { type ShelfBook } from './Dollhouse';
 
@@ -43,8 +44,15 @@ async function fetchShelf(): Promise<Book[]> {
   const books: Book[] = [];
   try {
     for (let page = 1; page <= 3; page++) {
+      // Goodreads closed the public list RSS in Nov 2026. GOODREADS_RSS_URL
+      // can carry a personal keyed feed URL (set in the host's env, never
+      // committed); without one the default URL is tried in case the public
+      // feed ever returns, and the committed snapshot below is the source.
+      const base =
+        process.env.GOODREADS_RSS_URL ??
+        `https://www.goodreads.com/review/list_rss/${GOODREADS_USER_ID}?shelf=${GOODREADS_SHELF}`;
       const res = await fetch(
-        `https://www.goodreads.com/review/list_rss/${GOODREADS_USER_ID}?shelf=${GOODREADS_SHELF}&page=${page}`,
+        `${base}${base.includes('?') ? '&' : '?'}page=${page}`,
         { next: { revalidate: 86400 } }
       );
       if (!res.ok) break;
@@ -67,9 +75,15 @@ async function fetchShelf(): Promise<Book[]> {
       if (items.length < 100) break;
     }
   } catch {
-    // Goodreads unreachable: render the page without the library
+    // Goodreads unreachable: fall through to the snapshot
   }
-  return books;
+  if (books.length > 0) return books;
+  // The committed snapshot keeps the shelf alive while the feed is gone; it
+  // must never be empty, or a feed outage would blank the live library again.
+  if (snapshot.length === 0) {
+    throw new Error('shelf snapshot is empty and the Goodreads feed returned no books');
+  }
+  return snapshot as Book[];
 }
 
 // Deterministic per-book geometry so the shelf is stable across renders

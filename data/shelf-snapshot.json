@@ -1,0 +1,464 @@
+[
+  {
+    "id": "60316972",
+    "title": "Dictatorship: It's Easier Than You Think!",
+    "author": "Sarah Kendzior",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1660054024i/60316972.jpg",
+    "pages": 304
+  },
+  {
+    "id": "52753678",
+    "title": "A Lab of One's Own: One Woman's Personal Journey Through Sexism in Science",
+    "author": "Rita Colwell",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1571572948i/52753678.jpg",
+    "pages": 288
+  },
+  {
+    "id": "222725518",
+    "title": "Empire of AI: Dreams and Nightmares in Sam Altman's OpenAI",
+    "author": "Karen Hao",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1734812256i/222725518.jpg",
+    "pages": 501
+  },
+  {
+    "id": "49247043",
+    "title": "This Is How They Tell Me the World Ends: The Cyberweapons Arms Race",
+    "author": "Nicole Perlroth",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1610927353i/49247043.jpg",
+    "pages": 528
+  },
+  {
+    "id": "396931",
+    "title": "The Origins of Totalitarianism",
+    "author": "Hannah Arendt",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1565095964i/396931.jpg",
+    "pages": 527
+  },
+  {
+    "id": "61089452",
+    "title": "A Hacker's Mind: How the Powerful Bend Society's Rules, and How to Bend them Back",
+    "author": "Bruce Schneier",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1668324838i/61089452.jpg",
+    "pages": 304
+  },
+  {
+    "id": "241374208",
+    "title": "The Proof in the Code: How a Truth Machine Is Transforming Math and AI",
+    "author": "Kevin Hartnett",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1762861492i/241374208.jpg",
+    "pages": 288
+  },
+  {
+    "id": "20821140",
+    "title": "World Order",
+    "author": "Henry Kissinger",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1742138380i/20821140.jpg",
+    "pages": 420
+  },
+  {
+    "id": "55959530",
+    "title": "There Is Nothing For You Here: Finding Opportunity in the Twenty-First Century",
+    "author": "Fiona Hill",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1619153870i/55959530.jpg",
+    "pages": 432
+  },
+  {
+    "id": "35356384",
+    "title": "How Democracies Die: What History Reveals About Our Future",
+    "author": "Steven Levitsky",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1523290463i/35356384.jpg",
+    "pages": 320
+  },
+  {
+    "id": "25330108",
+    "title": "Freedom is a Constant Struggle: Ferguson, Palestine and the Foundations of a Movement",
+    "author": "Angela Y. Davis",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1447140494i/25330108.jpg",
+    "pages": 158
+  },
+  {
+    "id": "11991",
+    "title": "The Fall",
+    "author": "Albert Camus",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1738704293i/11991.jpg",
+    "pages": 147
+  },
+  {
+    "id": "222411399",
+    "title": "The Need for Roots: Prelude to a declaration of duties to human beings",
+    "author": "Simone Weil",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1733781615i/222411399.jpg",
+    "pages": 296
+  },
+  {
+    "id": "457264",
+    "title": "The Second Sex",
+    "author": "Simone de Beauvoir",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1327978178i/457264.jpg",
+    "pages": 746
+  },
+  {
+    "id": "6514",
+    "title": "The Bell Jar",
+    "author": "Sylvia Plath",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1554582218i/6514.jpg",
+    "pages": 294
+  },
+  {
+    "id": "59785502",
+    "title": "Life Is Hard: How Philosophy Can Help Us Find Our Way",
+    "author": "Kieran Setiya",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1674052675i/59785502.jpg",
+    "pages": 234
+  },
+  {
+    "id": "18521",
+    "title": "A Room of One’s Own",
+    "author": "Virginia Woolf",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1327883012i/18521.jpg",
+    "pages": 112
+  },
+  {
+    "id": "11987",
+    "title": "The Myth of Sisyphus, and Other Essays",
+    "author": "Albert Camus",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1533718219i/11987.jpg",
+    "pages": 212
+  },
+  {
+    "id": "85767",
+    "title": "Gender Trouble: Feminism and the Subversion of Identity",
+    "author": "Judith Butler",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1349037224i/85767.jpg",
+    "pages": 236
+  },
+  {
+    "id": "18693771",
+    "title": "The Body Keeps the Score: Brain, Mind, and Body in the Healing of Trauma",
+    "author": "Bessel van der Kolk",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1594559067i/18693771.jpg",
+    "pages": 464
+  },
+  {
+    "id": "150245732",
+    "title": "It's Not You: Identifying and Healing from Narcissistic People",
+    "author": "Ramani Durvasula",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1695399112i/150245732.jpg",
+    "pages": 362
+  },
+  {
+    "id": "216249119",
+    "title": "Introduction to AI Safety, Ethics, and Society",
+    "author": "Dan Hendrycks",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1732362439i/216249119.jpg",
+    "pages": 544
+  },
+  {
+    "id": "11347563",
+    "title": "Cruel Optimism",
+    "author": "Lauren Berlant",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1705875716i/11347563.jpg",
+    "pages": 342
+  },
+  {
+    "id": "36906204",
+    "title": "Penis Envy and Other Bad Feelings: The Emotional Costs of Everyday Life",
+    "author": "Mari Ruti",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1516820030i/36906204.jpg",
+    "pages": 257
+  },
+  {
+    "id": "50489349",
+    "title": "The Alignment Problem: Machine Learning and Human Values",
+    "author": "Brian Christian",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1598630749i/50489349.jpg",
+    "pages": 496
+  },
+  {
+    "id": "57570032",
+    "title": "Career and Family: Women’s Century-Long Journey toward Equity",
+    "author": "Claudia Goldin",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1624823561i/57570032.jpg",
+    "pages": 344
+  },
+  {
+    "id": "7624",
+    "title": "Lord of the Flies",
+    "author": "William Golding",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1327869409i/7624.jpg",
+    "pages": 182
+  },
+  {
+    "id": "23692271",
+    "title": "Sapiens: A Brief History of Humankind",
+    "author": "Yuval Noah Harari",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1703329310i/23692271.jpg",
+    "pages": 512
+  },
+  {
+    "id": "15751404",
+    "title": "David and Goliath: Underdogs, Misfits, and the Art of Battling Giants",
+    "author": "Malcolm Gladwell",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1391813567i/15751404.jpg",
+    "pages": 305
+  },
+  {
+    "id": "59808605",
+    "title": "Strangers to Ourselves: Unsettled Minds and the Stories That Make Us",
+    "author": "Rachel Aviv",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1651275021i/59808605.jpg",
+    "pages": 276
+  },
+  {
+    "id": "313605",
+    "title": "Getting to Yes: Negotiating Agreement Without Giving In",
+    "author": "Roger Fisher",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1631383737i/313605.jpg",
+    "pages": 200
+  },
+  {
+    "id": "11468377",
+    "title": "Thinking, Fast and Slow",
+    "author": "Daniel Kahneman",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1317793965i/11468377.jpg",
+    "pages": 499
+  },
+  {
+    "id": "28257707",
+    "title": "The Subtle Art of Not Giving a F*ck: A Counterintuitive Approach to Living a Good Life",
+    "author": "Mark Manson",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1465761302i/28257707.jpg",
+    "pages": 212
+  },
+  {
+    "id": "40121378",
+    "title": "Atomic Habits: An Easy & Proven Way to Build Good Habits & Break Bad Ones",
+    "author": "James Clear",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1655988385i/40121378.jpg",
+    "pages": 319
+  },
+  {
+    "id": "17851885",
+    "title": "I Am Malala: The Story of the Girl Who Stood Up for Education and Was Shot by the Taliban",
+    "author": "Malala Yousafzai",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1375414895i/17851885.jpg",
+    "pages": 327
+  },
+  {
+    "id": "49127387",
+    "title": "Surrounded by Psychopaths: How to Protect Yourself from Being Manipulated and Exploited in Business",
+    "author": "Thomas Erikson",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1595210408i/49127387.jpg",
+    "pages": 272
+  },
+  {
+    "id": "53642699",
+    "title": "The Mountain Is You: Transforming Self-Sabotage Into Self-Mastery",
+    "author": "Brianna Wiest",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1590806892i/53642699.jpg",
+    "pages": 250
+  },
+  {
+    "id": "191912",
+    "title": "Engineering Culture: Control and Commitment in a High-Tech Corporation",
+    "author": "Gideon Kunda",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1389411008i/191912.jpg",
+    "pages": 320
+  },
+  {
+    "id": "268673",
+    "title": "The Managed Heart: Commercialization of Human Feeling",
+    "author": "Arlie Russell Hochschild",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1349003491i/268673.jpg",
+    "pages": 330
+  },
+  {
+    "id": "485894",
+    "title": "The Metamorphosis",
+    "author": "Franz Kafka",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1646444605i/485894.jpg",
+    "pages": 201
+  },
+  {
+    "id": "1772910",
+    "title": "White Nights",
+    "author": "Fyodor Dostoevsky",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1450699039i/1772910.jpg",
+    "pages": 82
+  },
+  {
+    "id": "57527339",
+    "title": "Trouble with Passion: How Searching for Fulfillment at Work Fosters Inequality",
+    "author": "Erin A. Cech",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1619546071i/57527339.jpg",
+    "pages": 344
+  },
+  {
+    "id": "198135021",
+    "title": "A Concise Guide to Macroeconomics: What Managers, Executives, and Students Need to Know",
+    "author": "David a Moss",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1697855731i/198135021.jpg",
+    "pages": null
+  },
+  {
+    "id": "170448",
+    "title": "Animal Farm",
+    "author": "George Orwell",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1325861570i/170448.jpg",
+    "pages": 141
+  },
+  {
+    "id": "12158480",
+    "title": "Why Nations Fail: The Origins of Power, Prosperity, and Poverty",
+    "author": "Daron Acemoğlu",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1348987396i/12158480.jpg",
+    "pages": 529
+  },
+  {
+    "id": "42422452",
+    "title": "The Privileged Poor: How Elite Colleges Are Failing Disadvantaged Students",
+    "author": "Anthony Abraham Jack",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1540308780i/42422452.jpg",
+    "pages": 288
+  },
+  {
+    "id": "61439040",
+    "title": "1984",
+    "author": "George Orwell",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1657781256i/61439040.jpg",
+    "pages": 368
+  },
+  {
+    "id": "49552",
+    "title": "The Stranger",
+    "author": "Albert Camus",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1738704267i/49552.jpg",
+    "pages": 123
+  },
+  {
+    "id": "13530973",
+    "title": "Antifragile: Things That Gain from Disorder",
+    "author": "Nassim Nicholas Taleb",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1352422827i/13530973.jpg",
+    "pages": 426
+  },
+  {
+    "id": "51855244",
+    "title": "The End of Love: A Sociology of Negative Relations",
+    "author": "Eva Illouz",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1585304171i/51855244.jpg",
+    "pages": 320
+  },
+  {
+    "id": "127823707",
+    "title": "Optimal: How to Sustain Personal and Organizational Excellence Every Day",
+    "author": "Daniel Goleman",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1685991350i/127823707.jpg",
+    "pages": 272
+  },
+  {
+    "id": "36288143",
+    "title": "Brotopia: Breaking Up the Boys' Club of Silicon Valley",
+    "author": "Emily Chang",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1621326555i/36288143.jpg",
+    "pages": 335
+  },
+  {
+    "id": "43306206",
+    "title": "The Courage to Be Disliked: How to Free Yourself, Change Your Life and Achieve Real Happiness",
+    "author": "Ichiro Kishimi",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1545421684i/43306206.jpg",
+    "pages": 288
+  },
+  {
+    "id": "136342721",
+    "title": "Unmasking AI: My Mission to Protect What Is Human in a World of Machines",
+    "author": "Joy Buolamwini",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1695850439i/136342721.jpg",
+    "pages": 336
+  },
+  {
+    "id": "244970115",
+    "title": "How to Rule the World",
+    "author": "Theo Baker",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1765262640i/244970115.jpg",
+    "pages": 336
+  },
+  {
+    "id": "28512671",
+    "title": "Everybody Lies: Big Data, New Data, and What the Internet Can Tell Us About Who We Really Are",
+    "author": "Seth Stephens-Davidowitz",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1489069766i/28512671.jpg",
+    "pages": 338
+  },
+  {
+    "id": "204927599",
+    "title": "Nexus: A Brief History of Information Networks from the Stone Age to AI",
+    "author": "Yuval Noah Harari",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1709986452i/204927599.jpg",
+    "pages": 528
+  },
+  {
+    "id": "223290770",
+    "title": "Cum am devenit feministă",
+    "author": "Emanuela Ignățoiu-Sora",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1736116103i/223290770.jpg",
+    "pages": 209
+  },
+  {
+    "id": "2587",
+    "title": "The Art of War - Sun Tzu's Classic in Plain English With Sun Pin's : The Art of Warfare",
+    "author": "Sun Tzu",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1348238164i/2587.jpg",
+    "pages": 157
+  },
+  {
+    "id": "63876547",
+    "title": "Never Enough: When Achievement Culture Becomes Toxic-and What We Can Do About It",
+    "author": "Jennifer Breheny Wallace",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1685350594i/63876547.jpg",
+    "pages": 320
+  },
+  {
+    "id": "124950497",
+    "title": "Ikigai: The Japanese Secret to a Long and Happy Life",
+    "author": "Héctor García",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1680629184i/124950497.jpg",
+    "pages": 208
+  },
+  {
+    "id": "29386685",
+    "title": "The Disrupted Workplace: Time and the Moral Order of Flexible Capitalism",
+    "author": "Benjamin H Snyder",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1635852460i/29386685.jpg",
+    "pages": 264
+  },
+  {
+    "id": "32714186",
+    "title": "(Not) Getting Paid to Do What You Love: Gender, Social Media, and Aspirational Work",
+    "author": "Brooke Erin Duffy",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1497093028i/32714186.jpg",
+    "pages": 320
+  },
+  {
+    "id": "6425420",
+    "title": "Liquidated: An Ethnography of Wall Street",
+    "author": "Karen Ho",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1348436329i/6425420.jpg",
+    "pages": 392
+  },
+  {
+    "id": "39364820",
+    "title": "Uberland: How Algorithms Are Rewriting the Rules of Work",
+    "author": "Alex Rosenblat",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1524157750i/39364820.jpg",
+    "pages": 374
+  },
+  {
+    "id": "42080198",
+    "title": "Flatlining: Race, Work, and Health Care in the New Economy",
+    "author": "Adia Harvey Wingfield",
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1550746599i/42080198.jpg",
+    "pages": 216
+  }
+]
