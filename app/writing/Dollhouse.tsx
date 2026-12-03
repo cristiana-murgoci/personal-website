@@ -287,11 +287,28 @@ type FallRect = {
   startTransform: string;
 };
 
-export default function Dollhouse({ books }: { books: ShelfBook[] }) {
-  const [room, setRoom] = useState<RoomId>('living');
-  const [line, setLine] = useState<string>(ROOMS.living.line);
+export default function Dollhouse({
+  books,
+  initialLibraryOpen = false,
+}: {
+  books: ShelfBook[];
+  initialLibraryOpen?: boolean;
+}) {
+  // A shared /library link arrives with library.sys open, the scholar
+  // standing in the library behind it; closing the shelf resumes the house.
+  const startRoom: RoomId = initialLibraryOpen ? 'library' : 'living';
+  const [room, setRoom] = useState<RoomId>(startRoom);
+  const [line, setLine] = useState<string>(ROOMS[startRoom].line);
   const [view, setView] = useState<'inside' | 'outside'>('inside');
   const [libraryOpen, setLibraryOpen] = useState(false);
+
+  // The shelf opens after mount, not in the server HTML: the open path then
+  // measures the shelf before it first paints (exactly like a click), so the
+  // server's unmeasured packing is never visible, and a no-JS visitor gets
+  // the house instead of an overlay that cannot close.
+  useEffect(() => {
+    if (initialLibraryOpen) setLibraryOpen(true);
+  }, [initialLibraryOpen]);
   const [swanOpen, setSwanOpen] = useState(false);
   // A book lifted off the shelf by the tentacle, shown cover-forward so the
   // full title and author read (the spines are truncated and the links are off).

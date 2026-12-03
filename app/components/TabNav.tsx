@@ -12,6 +12,8 @@ const TABS = [
 
 export default function TabNav() {
   const pathname = usePathname();
+  // /library is the shareable deep link into the Writing page's bookshelf
+  const active = pathname === '/library' ? '/writing' : pathname;
   return (
     <nav className={styles.tabBar}>
       {TABS.map(({ href, label }) => (
@@ -19,7 +21,7 @@ export default function TabNav() {
           key={href}
           href={href}
           scroll={false}
-          className={`${styles.tabButton} ${pathname === href ? styles.tabActive : ''}`}
+          className={`${styles.tabButton} ${active === href ? styles.tabActive : ''}`}
         >
           {label}
         </Link>
