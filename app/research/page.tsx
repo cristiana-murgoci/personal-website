@@ -15,27 +15,20 @@ const research = [
     org: "Harvard STAT 236",
     description: (
       <>
-        I asked which information best predicts who will write a first joint paper with whom.
-        I built a benchmark that ranks every candidate partner using only papers up to a cutoff
-        year and checks the rankings against the first collaborations of the next five years,
-        on forty years of statistics papers (MADStat). Pairs who already share a co-author are
-        the easiest to predict, but most new collaborations, 78% to 87% depending on the
-        cutoff, join people with no co-author in common. For them, topic similarity, citations,
-        and, where affiliations are recorded, a shared institution find more of the true
-        partners in a top-ten list than graph-based scores like PageRank do. I then rebuilt the
-        co-authorship graph for all of science (OpenAlex, 239.7 million works) to see whether
-        the patterns hold across fields. A pre-registered audit inspired by{' '}
-        <em>Data Feminism</em> asks who pays for distance and who makes the introductions. This was my course project for STAT 236, taught by Prof.
-        Zheng Tracy Ke. The{' '}
+        Built a benchmark that ranks every candidate co-author using only past papers, across
+        four decades of statistics journals. Showed that most new collaborations join people
+        with no co-author in common, where topic and citations beat graph scores like PageRank.
+        Defined a friction index, the odds of collaborating three steps apart versus two, and
+        found the third step grew costlier from 2000 to 2020 in 21 of 26 fields of science
+        (239.7 million works). Ran a pre-registered audit inspired by <em>Data Feminism</em>.{' '}
         <a
           href="/stat236_project.pdf"
           target="_blank"
           rel="noopener noreferrer"
           style={{ color: 'inherit', borderBottom: '1px solid var(--border)' }}
         >
-          full report (PDF) ↗
-        </a>{' '}
-        has the method, intervals, and robustness checks.
+          Full report (PDF) ↗
+        </a>
       </>
     ),
     tags: ["link prediction", "co-authorship graphs", "science of science"],
