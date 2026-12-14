@@ -3,6 +3,10 @@
     "id": "60316972",
     "title": "Dictatorship: It's Easier Than You Think!",
     "author": "Sarah Kendzior",
+    "authors": [
+      "Sarah Kendzior",
+      "Andrea Chalupa"
+    ],
     "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1660054024i/60316972.jpg",
     "pages": 304
   },
@@ -10,6 +14,10 @@
     "id": "52753678",
     "title": "A Lab of One's Own: One Woman's Personal Journey Through Sexism in Science",
     "author": "Rita Colwell",
+    "authors": [
+      "Rita Colwell",
+      "Sharon Bertsch McGrayne"
+    ],
     "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1571572948i/52753678.jpg",
     "pages": 288
   },
@@ -66,6 +74,10 @@
     "id": "35356384",
     "title": "How Democracies Die: What History Reveals About Our Future",
     "author": "Steven Levitsky",
+    "authors": [
+      "Steven Levitsky",
+      "Daniel Ziblatt"
+    ],
     "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1523290463i/35356384.jpg",
     "pages": 320
   },
@@ -213,6 +225,11 @@
     "id": "313605",
     "title": "Getting to Yes: Negotiating Agreement Without Giving In",
     "author": "Roger Fisher",
+    "authors": [
+      "Roger Fisher",
+      "William Ury",
+      "Bruce Patton"
+    ],
     "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1631383737i/313605.jpg",
     "pages": 200
   },
@@ -241,6 +258,9 @@
     "id": "17851885",
     "title": "I Am Malala: The Story of the Girl Who Stood Up for Education and Was Shot by the Taliban",
     "author": "Malala Yousafzai",
+    "withAuthors": [
+      "Christina Lamb"
+    ],
     "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1375414895i/17851885.jpg",
     "pages": 327
   },
@@ -311,6 +331,10 @@
     "id": "12158480",
     "title": "Why Nations Fail: The Origins of Power, Prosperity, and Poverty",
     "author": "Daron Acemoğlu",
+    "authors": [
+      "Daron Acemoğlu",
+      "James A. Robinson"
+    ],
     "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1348987396i/12158480.jpg",
     "pages": 529
   },
@@ -353,6 +377,10 @@
     "id": "127823707",
     "title": "Optimal: How to Sustain Personal and Organizational Excellence Every Day",
     "author": "Daniel Goleman",
+    "authors": [
+      "Daniel Goleman",
+      "Cary Cherniss"
+    ],
     "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1685991350i/127823707.jpg",
     "pages": 272
   },
@@ -367,6 +395,10 @@
     "id": "43306206",
     "title": "The Courage to Be Disliked: How to Free Yourself, Change Your Life and Achieve Real Happiness",
     "author": "Ichiro Kishimi",
+    "authors": [
+      "Ichiro Kishimi",
+      "Fumitake Koga"
+    ],
     "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1545421684i/43306206.jpg",
     "pages": 288
   },
@@ -401,7 +433,11 @@
   {
     "id": "223290770",
     "title": "Cum am devenit feministă",
-    "author": "Emanuela Ignățoiu-Sora",
+    "author": "Ionela Băluță",
+    "authors": [
+      "Ionela Băluță",
+      "Emanuela Ignățoiu-Sora"
+    ],
     "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1736116103i/223290770.jpg",
     "pages": 209
   },
@@ -409,6 +445,10 @@
     "id": "2587",
     "title": "The Art of War - Sun Tzu's Classic in Plain English With Sun Pin's : The Art of Warfare",
     "author": "Sun Tzu",
+    "authors": [
+      "Sun Tzu",
+      "Sun Pin"
+    ],
     "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1348238164i/2587.jpg",
     "pages": 157
   },
@@ -423,6 +463,10 @@
     "id": "124950497",
     "title": "Ikigai: The Japanese Secret to a Long and Happy Life",
     "author": "Héctor García",
+    "authors": [
+      "Héctor García",
+      "Francesc Miralles"
+    ],
     "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1680629184i/124950497.jpg",
     "pages": 208
   },
@@ -479,6 +523,10 @@
     "id": "51777543",
     "title": "Data Feminism",
     "author": "Catherine D’Ignazio",
+    "authors": [
+      "Catherine D’Ignazio",
+      "Lauren F. Klein"
+    ],
     "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1572991302i/51777543.jpg",
     "pages": 328
   },
@@ -502,5 +550,16 @@
     "author": "Mary Beard",
     "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1510770662i/36525023.jpg",
     "pages": 115
+  },
+  {
+    "id": "11865558",
+    "title": "Venture Deals: Be Smarter Than Your Lawyer and Venture Capitalist",
+    "author": "Brad Feld",
+    "authors": [
+      "Brad Feld",
+      "Jason Mendelson"
+    ],
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1356089559i/11865558.jpg",
+    "pages": 240
   }
 ]

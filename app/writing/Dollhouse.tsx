@@ -7,7 +7,9 @@ export type ShelfBook = {
   id: string;
   title: string;
   spine: string;
-  author: string;
+  author: string; // the first author: its initials go on the spine
+  authors: string[]; // every credited author, in cover order, for the cover
+  withAuthors?: string[]; // co-writers the cover credits as "with X"
   height: number;
   width: number;
   pattern: number;
@@ -200,6 +202,19 @@ function PixelGlyph({ art }: { art: SpineArt }) {
 
 const authorInitials = (author: string) =>
   author.split(/\s+/).map((w) => w[0]).filter(Boolean).join('').slice(0, 3).toUpperCase();
+
+// "A", "A and B", "A, B, and C": a list of names in running text.
+function nameList(names: string[]): string {
+  if (names.length < 3) return names.join(' and ');
+  return `${names.slice(0, -1).join(', ')}, and ${names[names.length - 1]}`;
+}
+
+// Every author as the cover credits them, for tooltips and screen readers:
+// "A and B", or "A with C" when the cover credits a co-writer that way.
+function byline(book: ShelfBook): string {
+  const main = nameList(book.authors);
+  return book.withAuthors?.length ? `${main} with ${nameList(book.withAuthors)}` : main;
+}
 
 // The face of a spine: its cover glyph, or its title + author initials. Shared
 // by the shelf and by the falling clone so the two look identical.
@@ -715,8 +730,8 @@ export default function Dollhouse({
                               visibility: presented?.id === book.id ? 'hidden' : undefined,
                               ...(bg ? { backgroundColor: bg, color: fg } : {}),
                             }}
-                            title={`${book.title} · ${book.author}`}
-                            aria-label={`${book.title} by ${book.author}`}
+                            title={`${book.title} · ${byline(book)}`}
+                            aria-label={`${book.title} by ${byline(book)}`}
                             onClick={(e) => {
                               const lib = libWinRef.current;
                               const el = e.currentTarget;
@@ -763,7 +778,7 @@ export default function Dollhouse({
                 className={ws.bookStage}
                 role="dialog"
                 aria-modal="true"
-                aria-label={`${presented.title} by ${presented.author}`}
+                aria-label={`${presented.title} by ${byline(presented)}`}
                 onClick={advanceStage}
               >
                 {phase === 'fall' && fallRect && (
@@ -799,7 +814,19 @@ export default function Dollhouse({
                         {presentedArt && (
                           <img className={ws.carryCoverIcon} src={presentedArt.img} alt="" aria-hidden="true" />
                         )}
-                        <span className={ws.carryAuthor}>{presented.author}</span>
+                        {/* Every author, one per line, like a co-written book's cover */}
+                        <span className={ws.carryAuthor}>
+                          {presented.authors.map((a) => (
+                            <span key={a} className={ws.carryAuthorName}>
+                              {a}
+                            </span>
+                          ))}
+                          {presented.withAuthors?.map((a) => (
+                            <span key={`with ${a}`} className={ws.carryAuthorName}>
+                              with {a}
+                            </span>
+                          ))}
+                        </span>
                       </div>
                     </div>
                   </div>

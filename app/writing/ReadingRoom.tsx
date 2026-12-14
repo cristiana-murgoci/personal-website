@@ -12,6 +12,12 @@ type Book = {
   id: string;
   title: string;
   author: string;
+  // Every credited author, in cover order, when there is more than one (the
+  // snapshot only; the Goodreads feed names just the first author).
+  authors?: string[];
+  // Co-writers the cover credits as "with X" (I Am Malala), kept apart so the
+  // cover can say so.
+  withAuthors?: string[];
   cover: string;
   pages: number | null;
 };
@@ -169,6 +175,8 @@ export default async function ReadingRoom({ openLibrary = false }: { openLibrary
         title: b.title,
         spine: spineLabel(b.title),
         author: b.author,
+        authors: b.authors?.length ? b.authors : [b.author],
+        ...(b.withAuthors?.length ? { withAuthors: b.withAuthors } : {}),
         height: 132 + (h % 8) * 8,
         // Spine thickness from the real page count, hashed fallback when absent
         width: b.pages
