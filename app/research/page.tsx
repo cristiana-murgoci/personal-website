@@ -4,10 +4,37 @@ import styles from '../page.module.css';
 export const metadata: Metadata = {
   title: 'Research',
   description:
-    'Research by Cristiana Murgoci on what predicts new scientific collaborations, AI alignment, multi-agent collusion, vision-language models for library cataloging, quantum ML, and trading strategy. AISES research on market-making for AI alignment.',
+    'Research by Cristiana Murgoci on LLM serving, what predicts new scientific collaborations, AI alignment, multi-agent collusion, vision-language models for library cataloging, quantum ML, and trading strategy. AISES research on market-making for AI alignment.',
 };
 
 const research = [
+  {
+    year: "Fall 2026",
+    title: "Hot Kernels, Cold Disks: Starting LLM Replicas Fast Enough for Autoscaling",
+    link: "https://github.com/cristiana-murgoci/cache-router",
+    org: "Harvard CS 2430",
+    description: (
+      <>
+        Cut LLM replica cold starts from 376 to 78 s without modifying vLLM, attacking the slow
+        start-up that makes AI services pay for idle GPUs or keep users waiting during traffic
+        spikes. Built an autoscaler for EC2 GPU machines behind the llm-d router; on one hour of
+        a production trace, bringing up a replica in 236 instead of 391 s cut a threshold
+        rule&apos;s late requests from 4.8% to 2.7% at the same GPU-hours. Reached 78 s by
+        shipping compile caches as plain files, fixing a silent failure that made FlashInfer
+        rebuild them, keeping the model on local NVMe, and reading it in the background.
+        Identified CPU-side initialization as the next bottleneck.{' '}
+        <a
+          href="/cs2430_project.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          style={{ color: 'inherit', borderBottom: '1px solid var(--border)' }}
+        >
+          Full report (PDF) ↗
+        </a>
+      </>
+    ),
+    tags: ["LLM serving", "cold start", "autoscaling"],
+  },
   {
     year: "Fall 2026",
     title: "What Predicts a New Collaboration? The Friend-of-a-Friend Network of Scientific Research",
